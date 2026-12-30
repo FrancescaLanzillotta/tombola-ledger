@@ -1,4 +1,11 @@
-# 🎲 Tombola Ledger
+## Live App & Mobile Installation
+
+**Open the app:** [tombola-ledger.vercel.app](https://tombola-ledger.vercel.app)
+
+You can also install it on your smartphone as a standalone, offline-ready app:
+- **iOS (Safari):** Open the link, tap **Share**, and select **Add to Home Screen**.
+- **Android (Chrome):** Open the link, tap the **three-dot menu**, and select **Install app** (or **Add to Home screen**).
+# Tombola Ledger
 
 **Tombola Ledger** is a mobile-first, offline-capable **Progressive Web App (PWA)** designed to replace spare change and mental math during live *Tombola* games. 
 
@@ -6,7 +13,7 @@ Operated from a single smartphone (the table's "banker"), it acts as a strict **
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Zero-Sum Accounting Engine:** All monetary calculations use integer cents to eliminate floating-point rounding errors and guarantee exact ledger balance at every step.
 - **Smart Prize Pool Distribution:** Automatically splits the round pot across *Ambo, Terna, Quaterna, Cinquina, Tombola* (plus optional *Tombolino*) into clean, rounded amounts using the Largest Remainder Method, with manual `+/-` overrides and one-tap rebalancing.
@@ -20,7 +27,7 @@ Operated from a single smartphone (the table's "banker"), it acts as a strict **
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework & Language:** [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) (`strict` mode)
 - **Build Tool:** [Vite](https://vitejs.dev/)
@@ -31,7 +38,7 @@ Operated from a single smartphone (the table's "banker"), it acts as a strict **
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 src/
@@ -49,7 +56,7 @@ src/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Node.js** 20.19+ and `npm`
@@ -75,11 +82,3 @@ Service Workers are generated during the production build. To test offline mode 
 npm run build
 npm run preview
 ```
-
----
-
-## 📱 Installing on Mobile
-
-Once deployed over HTTPS (e.g., Vercel, Netlify, or GitHub Pages):
-- **iOS (Safari):** Tap **Share** $\rightarrow$ **Add to Home Screen**.
-- **Android (Chrome):** Tap the **⋮** menu $\rightarrow$ **Install app**.
