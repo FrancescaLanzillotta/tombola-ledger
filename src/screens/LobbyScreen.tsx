@@ -49,18 +49,18 @@ export function LobbyScreen() {
           Giocatori al tavolo ({players.length})
         </h2>
 
-        <form onSubmit={handleSubmit} className="flex gap-2 mb-4">
+        <form onSubmit={handleSubmit} className="mb-4 flex gap-2">
           <input
             type="text"
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Nome giocatore..."
-            className="flex-1 rounded-xl bg-slate-950 border border-slate-700 px-3.5 py-2.5 text-base text-slate-100 placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
+            className="min-w-0 flex-1 rounded-xl border border-slate-700 bg-slate-950 px-3 py-2.5 text-base text-slate-100 placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none"
           />
           <button
             type="submit"
             disabled={!name.trim()}
-            className="rounded-xl bg-emerald-500 px-4 py-2.5 font-semibold text-slate-950 disabled:opacity-40 touch-manipulation"
+            className="shrink-0 rounded-xl bg-emerald-500 px-3.5 py-2.5 text-sm font-semibold text-slate-950 disabled:opacity-40 touch-manipulation"
           >
             Aggiungi
           </button>
